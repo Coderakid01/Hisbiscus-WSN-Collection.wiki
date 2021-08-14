@@ -1,7 +1,7 @@
 
 ## Wireless sensor networks (WSNs) refer to networks of spatially dispersed and dedicated sensors that monitor and record the physical conditions of the environment and forward the collected data to a central location. These are similar to wireless ad hoc networks in the sense that they rely on wireless connectivity and spontaneous formation of networks so that sensor data can be transported wirelessly.
 
-  <p align="center"><img src="https://github.com/Coderakid01/Medias/blob/main/W1.png" width="900"></a></p>
+  <p align="center"><img src="https://github.com/Coderakid01/Medias/blob/main/W1.jpg" width="900"></a></p>
 
 ### In this tutorial Repo we have 4 Types of WSN Projects
 1. One to One
